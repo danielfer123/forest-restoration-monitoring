@@ -1,5 +1,6 @@
 cff-version: "1.2.0"
 type: software
+license: MIT
 title: "Forest restoration monitoring in Mexico"
 message: "Please cite this software when using the dashboard or its code. Cite the original Dryad dataset separately when using the observations."
 authors:
