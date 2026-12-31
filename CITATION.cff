@@ -1,0 +1,29 @@
+cff-version: "1.2.0"
+type: software
+title: "Forest restoration monitoring in Mexico"
+message: "Please cite this software when using the dashboard or its code. Cite the original Dryad dataset separately when using the observations."
+authors:
+  - given-names: "Daniel Fernando"
+    family-names: "Angulo Cerón"
+    orcid: "https://orcid.org/0009-0005-3553-6694"
+repository-code: "https://github.com/danielfer123/forest-restoration-monitoring"
+url: "https://01a2caac-f4b7-e0b0-0532-ee8861ad9086.share.connect.posit.cloud/"
+abstract: >-
+  An independent R Shiny dashboard for analysing sapling survival and relative
+  height growth in Mexican montane cloud forest restoration projects.
+  The application reads a KoboToolbox working copy and compares it with
+  the Dryad reference dataset published by Tarin Toledo-Aceves in 2026
+  (doi:10.5061/dryad.k98sf7mn7). The reference contains 2,095 saplings
+  across 57 sites and 11 species. The software checks longitudinal records,
+  displays site-level maps, estimates survival with site-clustered bootstrap
+  intervals and compares scenarios for missing and inconsistent observations.
+  AI tools assisted with programming, analysis and documentation.
+keywords:
+  - forest restoration
+  - ecological monitoring
+  - tropical montane cloud forest
+  - sapling survival
+  - data quality
+  - KoboToolbox
+  - R Shiny
+  - Mexico
