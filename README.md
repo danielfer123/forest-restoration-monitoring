@@ -281,3 +281,25 @@ A permanent tag and dated visits would support monitoring beyond 24 months. The 
 **Original data** · Tarin Toledo-Aceves (2026). [Tropical montane cloud forest restoration plantings](https://doi.org/10.5061/dryad.k98sf7mn7). Dryad.
 
 **Independent portfolio project** · [Daniel Fernando Angulo Cerón](https://github.com/danielfer123). Secondary analysis, KoboToolbox integration and dashboard deployment. AI tools assisted with programming, analysis and documentation. This exercise does not represent an evaluation by the original researchers or by Trillion Trees.
+## License
+
+### Software
+
+The original software and associated documentation are
+released under the [MIT License](LICENSE).
+
+Copyright (c) 2026 Daniel Fernando Angulo Cerón.
+
+### Research Data
+
+The original ecological dataset is available under the
+[CC0 1.0 Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).
+
+Toledo-Aceves, T. (2026).
+Tropical montane cloud forest restoration plantings.
+Dryad.
+
+https://doi.org/10.5061/dryad.k98sf7mn7
+
+The original dataset retains its CC0 designation independently
+of the software license.
