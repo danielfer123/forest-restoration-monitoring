@@ -1,5 +1,6 @@
 [README (1).md](https://github.com/user-attachments/files/37042427/README.1.md)
 # Forest restoration monitoring in Mexico
+[![DOI](https://zenodo.org/badge/github/1519058619.svg)](https://doi.org/10.5281/zenodo.25825132)
 
 **Montane cloud forest · 2,095 saplings · 57 sites · 11 species · 24 months**
 
